@@ -240,6 +240,11 @@
       color: #FFFFFF;
     }
 
+    .icon-gate {
+      background-color: var(--sandstone-beige);
+      color: #FFFFFF;
+    }
+
     .card-text {
       flex: 1;
     }
@@ -344,7 +349,7 @@
           </div>
           <div class="card-text">
             <div class="card-title">กลุ่ม LINE หมู่บ้านสีวลี</div>
-            <div class="card-desc">พูดคุยแลกเปลี่ยนข่าวสาร ไม่ตกเทรนด์แน่นอน!</div>
+            <div class="card-desc">ติดต่อนิติบุคคล และรับข่าวสารชุมชน</div>
           </div>
           <div class="arrow-pill">↗</div>
         </a>
@@ -401,6 +406,28 @@
           </div>
           <div class="arrow-pill">↗</div>
         </a>
+
+        <!-- 4. Autogate Inquiry Form -->
+        <a id="link-autogate" href="#" target="_blank" rel="noopener noreferrer" class="menu-card" onclick="showReturnHint('สอบถามเกี่ยวกับระบบไม้กั้น (Autogate)')">
+          <div class="icon-circle icon-gate">
+            <!-- Cute Barrier Gate & Question Icon -->
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="12" width="5" height="9" rx="1"/>
+              <path d="M2 21h7"/>
+              <path d="M8 14l13-4"/>
+              <path d="M12 12.8v2.2"/>
+              <path d="M16 11.5v2.2"/>
+              <circle cx="18" cy="5.5" r="3.5"/>
+              <path d="M18 4.5v1"/>
+              <path d="M18 7h.01"/>
+            </svg>
+          </div>
+          <div class="card-text">
+            <div class="card-title">สอบถามระบบไม้กั้น (Autogate)</div>
+            <div class="card-desc">ส่งคำถามและข้อเสนอแนะการใช้งานทางเข้า-ออก</div>
+          </div>
+          <div class="arrow-pill">↗</div>
+        </a>
       </div>
 
       <!-- Reminder Banner when user clicks a link -->
@@ -432,7 +459,10 @@
       // 4. วางลิงก์ Google Form ลงทะเบียนป้ายทะเบียนรถ
       carRegisterForm: "https://forms.gle/1WwRuYxLrR7mSXR6A",
 
-      // 5. รูปภาพแบนเนอร์ (อัปโหลดไฟล์ชื่อ image_cb8fe1.jpg ไว้ในโฟลเดอร์เดียวกับ index.html)
+      // 5. ลิงก์ Google Form สอบถามเกี่ยวกับระบบไม้กั้นอัตโนมัติ (Autogate)
+      autogateQuestionForm: "https://docs.google.com/forms/d/e/1FAIpQLSfpNcr9HhWTn50v6eI9Gv3mPHIXTVvHeFiBiqzbUBokL8xL_A/viewform",
+
+      // 6. รูปภาพแบนเนอร์ (อัปโหลดไฟล์ชื่อ image_cb8fe1.jpg ไว้ในโฟลเดอร์เดียวกับ index.html)
       heroImage: "image_cb8fe1.jpg"
     };
 
@@ -441,6 +471,7 @@
     document.getElementById("link-app-ios").href = VILLAGE_LINKS.smartAppIOS;
     document.getElementById("link-app-android").href = VILLAGE_LINKS.smartAppAndroid;
     document.getElementById("link-car").href = VILLAGE_LINKS.carRegisterForm;
+    document.getElementById("link-autogate").href = VILLAGE_LINKS.autogateQuestionForm;
     document.getElementById("hero-image").src = VILLAGE_LINKS.heroImage;
 
     function showReturnHint(menuName) {
